@@ -1,3 +1,4 @@
+mod geometry;
 mod proj;
 
 use wasm_bindgen::prelude::*;
